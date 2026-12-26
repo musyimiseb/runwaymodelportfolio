@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>Juliet Bosibori — Runway Model &amp; Fashion Icon</title>
+  <meta name="description" content="Portfolio of Juliet Bosibori — runway model, pageant titleholder and fashion creative based in Kisii, Kenya." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23b08a9e'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%230b0b0b' font-family='Georgia,serif' font-weight='bold'>JB</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --ink:        #0b0b0b;
+      --ink-2:      #141414;
+      --paper:      #f4efe9;
+      --paper-2:    #faf7f3;
+      --accent:     #b08a9e;
+      --accent-deep:#8a6078;
+      --muted:      #6b6b6b;
+      --line:       rgba(0,0,0,.10);
+      --line-light: rgba(255,255,255,.10);
+      --max:        1440px;
+      --pad:        clamp(20px, 5vw, 72px);
+      --ease:       cubic-bezier(.22,.61,.36,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body.no-scroll { overflow: hidden; }
+
+    img { display: block; max-width: 100%; height: auto; }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -.02em;
+    }
+
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-inline: var(--pad);
+    }
+
+    .section { padding: clamp(72px, 9vw, 132px) 0; position: relative; }
+
+    .on-dark { background: var(--ink); color: #fff; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+    }
+    .eyebrow::before {
+      content: '';
+      width: 34px;
+      height: 1px;
+      background: var(--accent);
+      flex: none;
+    }
+    .on-dark .eyebrow { color: var(--accent); }
+
+    .sec-head {
+      max-width: 720px;
+      margin-bottom: clamp(38px, 5.5vw, 68px);
+    }
+    .sec-head h2 {
+      font-size: clamp(2.15rem, 5.2vw, 3.9rem);
+      margin: 16px 0 14px;
+    }
+    .sec-head p {
+      color: var(--muted);
+      font-weight: 300;
+      font-size: clamp(.94rem, 1.5vw, 1.04rem);
+      max-width: 560px;
+    }
+    .on-dark .sec-head p { color: #a5a5a5; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 34px;
+      border: 1px solid #fff;
+      color: #fff;
+      background: transparent;
+      font-family: inherit;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background .35s var(--ease), border-color .35s var(--ease),
+                  color .35s var(--ease), transform .35s var(--ease);
+    }
+    .btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--ink);
+      transform: translateY(-2px);
+    }
+    .btn-solid {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+    .btn-solid:hover { background: #fff; border-color: #fff; }
+
+    .btn-dark { border-color: var(--ink); color: var(--ink); }
+    .btn-dark:hover { color: var(--ink); }
+
+    .header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 900;
+      padding: 22px 0;
+      transition: padding .35s var(--ease), background .35s var(--ease),
+                  box-shadow .35s var(--ease);
+    }
+    .header.scrolled {
+      padding: 11px 0;
+      background: rgba(11, 11, 11, .93);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, .07);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      position: relative;
+      z-index: 902;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      letter-spacing: .01em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .brand em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .nav { position: relative; z-index: 901; }
+    .nav ul { display: flex; gap: clamp(18px, 2.3vw, 34px); list-style: none; }
+    .nav-link {
+      position: relative;
+      display: inline-block;
+      padding: 6px 0;
+      color: rgba(255, 255, 255, .72);
+      text-decoration: none;
+      font-size: .7rem;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      transition: color .3s var(--ease);
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 0; height: 1px;
+      background: var(--accent);
+      transition: width .35s var(--ease);
+    }
+    .nav-link:hover,
+    .nav-link.active { color: #fff; }
+    .nav-link:hover::after,
+    .nav-link.active::after { width: 100%; }
+
+    .nav-toggle {
+      position: relative;
+      z-index: 902;
+      display: none;
+      width: 44px;
+      height: 44px;
+      margin-right: -10px;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+    .nav-toggle span {
+      position: absolute;
+      left: 11px;
+      width: 22px;
+      height: 1.5px;
+      background: #fff;
+      transition: transform .35s var(--ease), top .35s var(--ease);
+    }
+    .nav-toggle span:nth-child(1) { top: 17px; }
+    .nav-toggle span:nth-child(2) { top: 24px; }
+    .nav-toggle.open span:nth-child(1) { top: 21px; transform: rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { top: 21px; transform: rotate(-45deg); }
+
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      background: var(--ink);
+      color: #fff;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      opacity: .58;
+      filter: grayscale(.25) contrast(1.06);
+      transform: scale(1.06);
+      animation: heroSettle 2.2s var(--ease) both;
+    }
+    @keyframes heroSettle {
+      from { transform: scale(1.14); opacity: 0; }
+      to   { transform: scale(1.06); opacity: .58; }
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(11,11,11,.78) 0%, rgba(11,11,11,.30) 38%, rgba(11,11,11,.88) 100%),
+        linear-gradient(100deg, rgba(11,11,11,.72) 0%, rgba(11,11,11,0) 58%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding-block: 150px 110px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.9rem, 9.2vw, 6.6rem);
+      font-weight: 700;
+      line-height: .95;
+      letter-spacing: -.035em;
+      margin: 0 0 26px;
+      text-shadow: 0 18px 50px rgba(0, 0, 0, .5);
+    }
+    .hero h1 em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .hero-sub {
+      font-size: clamp(.72rem, 1.8vw, .92rem);
+      font-weight: 400;
+      letter-spacing: clamp(.18em, 1vw, .38em);
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .82);
+      margin-bottom: 40px;
+      max-width: 520px;
+    }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .hero-scroll {
+      position: absolute;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      font-size: .58rem;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .55);
+    }
+    .hero-scroll::after {
+      content: '';
+      width: 1px;
+      height: 44px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+      animation: scrollLine 2.4s ease-in-out infinite;
+    }
+    @keyframes scrollLine {
+      0%   { transform: scaleY(0); transform-origin: top; }
+      50%  { transform: scaleY(1); transform-origin: top; }
+      51%  { transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+      gap: clamp(32px, 6vw, 84px);
+      align-items: start;
+    }
+
+    .about-media {
+      position: sticky;
+      top: 104px;
+      padding-right: 18px;
+      padding-bottom: 18px;
+      z-index: 0;
+    }
+    .about-media img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .about-media::after {
+      content: '';
+      position: absolute;
+      inset: 18px 0 0 18px;
+      border: 1px solid var(--accent);
+      z-index: -1;
+    }
+
+    .about-text h3 {
+      font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      position: relative;
+    }
+    .about-text h3::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 46px; height: 2px;
+      background: var(--accent);
+    }
+    .about-text p {
+      color: #333;
+      font-size: clamp(.95rem, 1.5vw, 1.02rem);
+      line-height: 1.85;
+      margin-bottom: 34px;
+      font-weight: 300;
+    }
+    .about-text p:last-of-type { margin-bottom: 0; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 38px;
+    }
+    .stat {
+      background: var(--paper);
+      padding: 20px 8px;
+      text-align: center;
+    }
+    .stat b {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      color: var(--accent-deep);
+      line-height: 1.2;
+    }
+    .stat span {
+      display: block;
+      margin-top: 4px;
+      font-size: .58rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .ach-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+      gap: 16px;
+    }
+    .ach {
+      position: relative;
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 26px 22px 24px;
+      overflow: hidden;
+      transition: transform .45s var(--ease), box-shadow .45s var(--ease);
+    }
+    .ach::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0;
+      width: 3px; height: 0;
+      background: var(--accent);
+      transition: height .5s var(--ease);
+    }
+    .ach:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 26px 44px -26px rgba(0, 0, 0, .45);
+    }
+    .ach:hover::before { height: 100%; }
+
+    .ach i {
+      position: absolute;
+      right: 18px; top: 18px;
+      font-size: .95rem;
+      color: var(--accent);
+      opacity: .55;
+    }
+    .ach-year {
+      font-size: .64rem;
+      font-weight: 600;
+      letter-spacing: .22em;
+      color: var(--accent-deep);
+    }
+    .ach h3 {
+      font-size: 1.1rem;
+      margin: 10px 0 6px;
+      line-height: 1.3;
+    }
+    .ach p {
+      font-size: .78rem;
+      letter-spacing: .05em;
+      color: var(--muted);
+    }
+
+    .campaign {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(30px, 5vw, 76px);
+      align-items: center;
+      padding-block: clamp(38px, 6vw, 74px);
+      border-top: 1px solid var(--line-light);
+    }
+    .campaign:first-of-type { border-top: 0; padding-top: 0; }
+    .campaign:last-of-type { padding-bottom: 0; }
+
+    .campaign.rev .campaign-media { order: 2; }
+    .campaign.rev .campaign-body  { order: 1; }
+
+    .campaign-media { position: relative; }
+    .campaign-media img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .campaign-media::after {
+      content: '';
+      position: absolute;
+      inset: 16px -16px -16px 16px;
+      border: 1px solid rgba(176, 138, 158, .5);
+      pointer-events: none;
+    }
+
+    .campaign-body .num {
+      font-size: .66rem;
+      font-weight: 600;
+      letter-spacing: .26em;
+      color: var(--accent);
+    }
+    .campaign-body h3 {
+      font-size: clamp(1.6rem, 3.4vw, 2.35rem);
+      margin: 14px 0 18px;
+      color: #fff;
+    }
+    .campaign-body p {
+      color: #b3b3b3;
+      font-weight: 300;
+      font-size: clamp(.94rem, 1.5vw, 1.01rem);
+      margin-bottom: 16px;
+    }
+    .campaign-body .btn { margin-top: 10px; }
+
+    .runway-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .runway-card {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #e6e0d9;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+    }
+    .runway-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .8s var(--ease);
+    }
+    .runway-card:hover img { transform: scale(1.07); }
+    .runway-card figcaption {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      z-index: 2;
+      padding: 34px 16px 15px;
+      background: linear-gradient(to top, rgba(0, 0, 0, .88), transparent);
+      color: #fff;
+      font-size: .66rem;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      text-align: left;
+    }
+
+    .gallery-section { background: var(--paper-2); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .g-item {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #e6e0d9;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+    }
+    .g-item img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .9s var(--ease);
+    }
+    .g-item:hover img { transform: scale(1.08); }
+
+    .g-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, .78), transparent 58%);
+      opacity: 0;
+      transition: opacity .4s var(--ease);
+      pointer-events: none;
+    }
+    .g-item:hover::after { opacity: 1; }
+
+    .g-cap {
+      position: absolute;
+      left: 14px; right: 14px; bottom: 14px;
+      z-index: 2;
+      color: #fff;
+      font-size: .64rem;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      text-align: left;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity .4s var(--ease), transform .4s var(--ease);
+      pointer-events: none;
+    }
+    .g-item:hover .g-cap { opacity: 1; transform: none; }
+
+    .footer {
+      background: var(--ink);
+      color: #b9b9b9;
+      padding: clamp(56px, 8vw, 88px) 0 28px;
+      border-top: 3px solid var(--accent);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.2fr;
+      gap: clamp(30px, 5vw, 60px);
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.1;
+    }
+    .footer-logo em { font-style: normal; color: var(--accent); }
+
+    .footer-tagline {
+      margin: 14px 0 22px;
+      font-size: .86rem;
+      font-weight: 300;
+      color: #8d8d8d;
+      max-width: 300px;
+    }
+
+    .socials { display: flex; gap: 10px; }
+    .socials a {
+      width: 42px; height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line-light);
+      color: #fff;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background .3s var(--ease), border-color .3s var(--ease),
+                  transform .3s var(--ease);
+    }
+    .socials a:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--ink);
+      transform: translateY(-3px);
+    }
+
+    .footer-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      position: relative;
+    }
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 26px; height: 1px;
+      background: var(--accent);
+    }
+
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a {
+      font-size: .86rem;
+      color: #9a9a9a;
+      text-decoration: none;
+      transition: color .3s var(--ease), transform .3s var(--ease);
+      display: inline-block;
+    }
+    .footer-links a:hover { color: #fff; transform: translateX(4px); }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .86rem;
+      margin-bottom: 12px;
+      color: #9a9a9a;
+    }
+    .contact-row i { color: var(--accent); width: 16px; font-size: .85rem; }
+
+    .footer-bottom {
+      margin-top: clamp(34px, 5vw, 52px);
+      padding-top: 22px;
+      border-top: 1px solid var(--line-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .copyright { font-size: .78rem; color: #757575; }
+
+    .to-top {
+      width: 42px; height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line-light);
+      color: #fff;
+      text-decoration: none;
+      transition: background .3s var(--ease), border-color .3s var(--ease),
+                  transform .3s var(--ease);
+    }
+    .to-top:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--ink);
+      transform: translateY(-3px);
+    }
+
+    .lb {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(16px, 5vw, 56px);
+      background: rgba(6, 6, 6, .96);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s var(--ease), visibility .3s var(--ease);
+    }
+    .lb.open { opacity: 1; visibility: visible; }
+
+    .lb-figure {
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .lb-figure img {
+      max-width: min(1080px, 100%);
+      max-height: 76vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, .7);
+    }
+    .lb-figure figcaption {
+      font-size: .68rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    .lb-btn {
+      position: absolute;
+      width: 48px; height: 48px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, .07);
+      border: 1px solid rgba(255, 255, 255, .14);
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background .3s var(--ease), border-color .3s var(--ease);
+    }
+    .lb-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+
+    .lb-close { top: clamp(14px, 3vw, 28px); right: clamp(14px, 3vw, 28px); }
+    .lb-prev  { left: clamp(10px, 3vw, 28px);  top: 50%; transform: translateY(-50%); }
+    .lb-next  { right: clamp(10px, 3vw, 28px); top: 50%; transform: translateY(-50%); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .8s var(--ease) var(--d, 0s),
+                  transform .8s var(--ease) var(--d, 0s);
+      will-change: opacity, transform;
+    }
+    .reveal.in { opacity: 1; transform: none; will-change: auto; }
+
+    @media (max-width: 1080px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-media { position: static; max-width: 520px; margin-bottom: 8px; }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      .nav-toggle { display: block; }
+
+      .nav {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--ink);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity .4s var(--ease), visibility .4s var(--ease);
+      }
+      .nav.open { opacity: 1; visibility: visible; }
+
+      .nav ul {
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+        width: min(340px, 82vw);
+      }
+      .nav li { border-bottom: 1px solid rgba(255, 255, 255, .08); }
+      .nav li:first-child { border-top: 1px solid rgba(255, 255, 255, .08); }
+
+      .nav-link {
+        display: block;
+        padding: 20px 0;
+        font-family: 'Playfair Display', serif;
+        font-size: 1.45rem;
+        font-weight: 500;
+        letter-spacing: .01em;
+        text-transform: none;
+        color: rgba(255, 255, 255, .8);
+      }
+      .nav-link::after { display: none; }
+      .nav-link.active { color: var(--accent); }
+
+      .campaign { grid-template-columns: 1fr; }
+      .campaign.rev .campaign-media { order: 0; }
+      .campaign.rev .campaign-body  { order: 1; }
+      .campaign-media { max-width: 560px; }
+      .campaign-media::after { inset: 12px -12px -12px 12px; }
+    }
+
+    @media (max-width: 720px) {
+      .hero-content { padding-block: 132px 96px; }
+      .hero-scroll { display: none; }
+
+      .runway-grid {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        margin-inline: calc(var(--pad) * -1);
+        padding-inline: var(--pad);
+        padding-bottom: 6px;
+      }
+      .runway-grid::-webkit-scrollbar { display: none; }
+      .runway-card {
+        flex: 0 0 74vw;
+        scroll-snap-align: center;
+      }
+
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .g-cap { left: 10px; right: 10px; bottom: 10px; }
+
+      .stats { grid-template-columns: repeat(2, 1fr); }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 34px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: clamp(2.5rem, 13vw, 3.4rem); }
+      .hero-actions .btn { width: 100%; justify-content: center; }
+      .ach-grid { grid-template-columns: 1fr; }
+      .lb-prev, .lb-next { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .hero-img { animation: none; opacity: .58; transform: scale(1.06); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">Juliet <em>Bosibori</em></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#footer">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <img class="hero-img" src="img/profile.jpeg" alt="Juliet Bosibori" fetchpriority="high" decoding="async" />
+
+    <div class="container hero-content">
+      <h1>Juliet<br /><em>Bosibori</em></h1>
+      <p class="hero-sub">Runway Model &amp; Fashion Icon</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-solid">View Portfolio</a>
+        <a href="#gallery" class="btn">Explore Gallery</a>
+      </div>
+    </div>
+
+    <span class="hero-scroll">Scroll</span>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">About Me</span>
+        <h2>Grace. Power.<br />Storytelling through movement.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="img/foa2.jpeg" alt="Juliet Bosibori" loading="lazy" decoding="async" />
+        </div>
+
+        <div class="about-text reveal" style="--d:.1s">
+          <h3>Runway Model</h3>
+          <p>Ready to talk fashion and the thrill of the runway? I'm Juliet Bosibori, and if there's a catwalk shimmering under the lights in Kenya, chances are I've owned a piece of it. From the pulsating energy of Kisii University Cultural Week to exclusive showcases highlighting Kenya's emerging design talent, each experience has been a lesson in grace, power, and the art of storytelling through movement.</p>
+
+          <h3>More Than the Walk</h3>
+          <p>My journey extends far beyond the lights. My love for this industry runs deep, constantly inspiring me to explore new styles, dissect emerging trends, and understand the cultural narratives woven into clothing. This passion fuels my work as a brand ambassador, where I bring a brand's vision to life and forge authentic connections.</p>
+
+          <h3>Measurements &amp; Physical Presence</h3>
+          <p>Staying true to my craft means honoring the physicality of fashion. These details aren't just numbers — they're part of the silhouette I bring to the lens and the runway.</p>
+
+          <div class="stats">
+            <div class="stat"><b>5'4"</b><span>Height</span></div>
+            <div class="stat"><b>57 kg</b><span>Weight</span></div>
+            <div class="stat"><b>26"</b><span>Waist</span></div>
+            <div class="stat"><b>UK 6</b><span>Size</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="achievements" style="padding-top: 0;">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Recognition</span>
+        <h2>My Achievements</h2>
+        <p>Recognitions and titles earned throughout my career.</p>
+      </div>
+
+      <div class="ach-grid">
+        <article class="ach reveal" style="--d:.02s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2026</span>
+          <h3>Miss Kisii County</h3>
+          <p>MR &amp; MRS Kisii</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.06s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2025</span>
+          <h3>Miss Water Pavillion Hotel</h3>
+          <p>Water Pavillion Hotel</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.10s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2024</span>
+          <h3>1st Runners up — Miss Forever Africa PD</h3>
+          <p>Forever Africa PD</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.14s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2025</span>
+          <h3>1st Runners up — Miss Mumias East</h3>
+          <p>Mumias East</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.18s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2024</span>
+          <h3>1st Runners up — Miss Mumias East</h3>
+          <p>Mumias East</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.22s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2025</span>
+          <h3>2nd Runners up — Miss Kisii University</h3>
+          <p>Kisii University</p>
+        </article>
+
+        <article class="ach reveal" style="--d:.26s">
+          <i class="fas fa-crown"></i>
+          <span class="ach-year">2024</span>
+          <h3>2nd Runners up — Miss Kisii University</h3>
+          <p>Kisii University</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-dark" id="portfolio">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Editorial</span>
+        <h2>Purpose in Every Pose</h2>
+        <p>Editorial excellence and advocacy.</p>
+      </div>
+
+      <article class="campaign">
+        <div class="campaign-media reveal">
+          <img src="img/2125872345.jpg" alt="Fashion campaign" loading="lazy" decoding="async" />
+        </div>
+        <div class="campaign-body reveal" style="--d:.1s">
+          <span class="num">01 — Advocacy</span>
+          <h3>My Advocacy</h3>
+          <p>Beyond fashion, I use my platform to make a real difference. My academic journey in Animal Science has instilled a profound respect for life and a deep understanding of welfare.</p>
+          <p>This foundation drives my commitment to initiatives like “Bridge of Kindness: Culture Meets Compassion,” advocating for needy street children and creating impactful, dignified change.</p>
+        </div>
+      </article>
+
+      <article class="campaign rev">
+        <div class="campaign-media reveal">
+          <img src="img/soap.jpeg" alt="Vision behind the style" loading="lazy" decoding="async" />
+        </div>
+        <div class="campaign-body reveal" style="--d:.1s">
+          <span class="num">02 — Vision</span>
+          <h3>Vision Behind the Style</h3>
+          <p>I want to build a strong and authentic presence within the fashion industry by creating engaging content, showcasing different styles and trends, and collaborating with fashion brands, designers, photographers and other creatives.</p>
+          <p>I am passionate about exploring diverse looks — from elegant and sophisticated fashion to contemporary, cultural and everyday styles — while maintaining my own unique identity. Through consistency, professionalism and genuine connection with my audience, I aim to grow into a respected fashion personality and build meaningful partnerships with brands that value originality, quality and positive influence.</p>
+        </div>
+      </article>
+
+      <article class="campaign">
+        <div class="campaign-media reveal">
+          <img src="img/publication.jpeg" alt="Editorial work" loading="lazy" decoding="async" />
+        </div>
+        <div class="campaign-body reveal" style="--d:.1s">
+          <span class="num">03 — Press</span>
+          <h3>Editorial Excellence</h3>
+          <p>Appearing in fashion publications has been a highlight. My editorial in Urban Hype has been celebrated for its artistic vision and creative expression.</p>
+          <p>Working with world-renowned photographers allows me to explore different facets of modeling beyond the runway.</p>
+          <a href="https://urbanhypedaily.blogspot.com/2024/09/meet-kisiis-finest-rising-pageant-model.html" target="_parent" class="btn">View Editorial</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="runway">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">On the Catwalk</span>
+        <h2>Runway Highlights</h2>
+        <p>Iconic moments from fashion events.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="runway-grid">
+        <button type="button" class="runway-card reveal" data-lb="img/foa2.jpeg" data-cap="Face of Africa 2026">
+          <img src="img/foa2.jpeg" alt="Face of Africa 2026" loading="lazy" decoding="async" />
+          <figcaption>Face of Africa 2026</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.05s" data-lb="img/foa3.jpeg" data-cap="Face of Africa 2026">
+          <img src="img/foa3.jpeg" alt="Face of Africa 2026" loading="lazy" decoding="async" />
+          <figcaption>Face of Africa 2026</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.10s" data-lb="img/mumiaseast.jpeg" data-cap="Mr and Mrs Mumias East 2025">
+          <img src="img/mumiaseast.jpeg" alt="Mr and Mrs Mumias East 2025" loading="lazy" decoding="async" />
+          <figcaption>Mr &amp; Mrs Mumias East 2025</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" data-lb="img/waterpavillion2.jpeg" data-cap="Mrs Water Pavillion Hotel">
+          <img src="img/waterpavillion2.jpeg" alt="Mrs Water Pavillion Hotel" loading="lazy" decoding="async" />
+          <figcaption>Mrs Water Pavillion Hotel</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.05s" data-lb="img/misskisii.jpeg" data-cap="Mr & Mrs Kisii 2026">
+          <img src="img/misskisii.jpeg" alt="Mr and Mrs Kisii 2026" loading="lazy" decoding="async" />
+          <figcaption>Mr &amp; Mrs Kisii 2026</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.10s" data-lb="img/ksu2025.jpg" data-cap="KSU Cultural Week">
+          <img src="img/ksu2025.jpg" alt="KSU Cultural Week" loading="lazy" decoding="async" />
+          <figcaption>KSU Cultural Week</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" data-lb="img/WhatsApp%20Image%202025-06-20%20at%2013.50.06%20(2).jpeg" data-cap="FAPD 24/25">
+          <img src="img/WhatsApp%20Image%202025-06-20%20at%2013.50.06%20(2).jpeg" alt="FAPD 24/25" loading="lazy" decoding="async" />
+          <figcaption>FAPD 24/25</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.05s" data-lb="img/mumiasrunway.jpeg" data-cap="Mr & Mrs Mumias East 2024">
+          <img src="img/mumiasrunway.jpeg" alt="Mr and Mrs Mumias East 2024" loading="lazy" decoding="async" />
+          <figcaption>Mr &amp; Mrs Mumias East 2024</figcaption>
+        </button>
+
+        <button type="button" class="runway-card reveal" style="--d:.10s" data-lb="img/prison.jpg" data-cap="Kisii Women Prison">
+          <img src="img/prison.jpg" alt="Kisii Women Prison" loading="lazy" decoding="async" />
+          <figcaption>Kisii Women Prison</figcaption>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Portfolio Gallery</h2>
+        <p>A showcase of my finest moments in the fashion world. Tap any image to view it full screen.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button type="button" class="g-item reveal" data-lb="img/foa1.jpeg" data-cap="Mrs Face of Africa">
+          <img src="img/foa1.jpeg" alt="Mrs Face of Africa" loading="lazy" decoding="async" />
+          <span class="g-cap">Mrs Face of Africa</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/tv.jpeg" data-cap="TV Interview">
+          <img src="img/tv.jpeg" alt="TV interview" loading="lazy" decoding="async" />
+          <span class="g-cap">TV Interview</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/shoot.jpg" data-cap="Photo Session">
+          <img src="img/shoot.jpg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/waterpavillion.jpeg" data-cap="Photo Session">
+          <img src="img/waterpavillion.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/newspaper.jpeg" data-cap="Newspaper">
+          <img src="img/newspaper.jpeg" alt="Newspaper headlines" loading="lazy" decoding="async" />
+          <span class="g-cap">Newspaper</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/foa2.jpeg" data-cap="Mrs Face of Africa">
+          <img src="img/foa2.jpeg" alt="Mrs Face of Africa" loading="lazy" decoding="async" />
+          <span class="g-cap">Mrs Face of Africa</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo13.jpeg" data-cap="Photo Session">
+          <img src="img/photo13.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo1.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo1.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo7.jpeg" data-cap="Photo Session">
+          <img src="img/photo7.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/mumiasrunway.jpeg" data-cap="Mumias East Runway">
+          <img src="img/mumiasrunway.jpeg" alt="Mumias East runway" loading="lazy" decoding="async" />
+          <span class="g-cap">Mumias East Runway</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo8.jpeg" data-cap="Photo Session">
+          <img src="img/photo8.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo2.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo2.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo9.jpeg" data-cap="Photo Session">
+          <img src="img/photo9.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/WhatsApp%20Image%202025-06-20%20at%2013.50.07%20(1).jpeg" data-cap="Mrs FAPD 24/25">
+          <img src="img/WhatsApp%20Image%202025-06-20%20at%2013.50.07%20(1).jpeg" alt="Mrs FAPD 24/25" loading="lazy" decoding="async" />
+          <span class="g-cap">Mrs FAPD 24/25</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo10.jpeg" data-cap="Photo Session">
+          <img src="img/photo10.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo3.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo3.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo11.jpeg" data-cap="Photo Session">
+          <img src="img/photo11.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/missksublue.jpeg" data-cap="KSU Cultural Week 2024">
+          <img src="img/missksublue.jpeg" alt="High fashion — KSU Cultural Week 2024" loading="lazy" decoding="async" />
+          <span class="g-cap">KSU Cultural Week 2024</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo12.jpeg" data-cap="Photo Session">
+          <img src="img/photo12.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo4.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo4.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/sports.jpg" data-cap="KSU Cultural Week 2025">
+          <img src="img/sports.jpg" alt="KSU Cultural Week 2025" loading="lazy" decoding="async" />
+          <span class="g-cap">KSU Cultural Week 2025</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/her.jpeg" data-cap="Beauty Shoot">
+          <img src="img/her.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo17.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo17.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo5.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo5.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/WhatsApp%20Image%202025-06-20%20at%2013.50.03.jpeg" data-cap="Beauty Shoot">
+          <img src="img/WhatsApp%20Image%202025-06-20%20at%2013.50.03.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo18.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo18.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo14.jpeg" data-cap="Photo Session">
+          <img src="img/photo14.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Photo Session</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/mumias.jpeg" data-cap="Beauty Shoot">
+          <img src="img/mumias.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/photo6.jpeg" data-cap="Beauty Shoot">
+          <img src="img/photo6.jpeg" alt="Beauty shoot" loading="lazy" decoding="async" />
+          <span class="g-cap">Beauty Shoot</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/childrenhome.jpeg" data-cap="Visit to Children Home">
+          <img src="img/childrenhome.jpeg" alt="Visit to children home" loading="lazy" decoding="async" />
+          <span class="g-cap">Visit to Children Home</span>
+        </button>
+
+        <button type="button" class="g-item reveal" data-lb="img/WhatsApp%20Image%202025-06-20%20at%2013.50.04.jpeg" data-cap="Mumias East Crowning">
+          <img src="img/WhatsApp%20Image%202025-06-20%20at%2013.50.04.jpeg" alt="Mumias East crowning" loading="lazy" decoding="async" />
+          <span class="g-cap">Mumias East Crowning</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Juliet <em>Bosibori</em></div>
+          <p class="footer-tagline">Runway model, pageant titleholder and fashion creative telling stories through movement.</p>
+          <div class="socials">
+            <a href="https://www.instagram.com/queennjuliet" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:julietontere@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.tiktok.com/@queennjuliet0" aria-label="TikTok" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/254704890661" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <div class="contact-row"><i class="fas fa-map-marker-alt"></i> Kisii, Kenya</div>
+          <div class="contact-row"><i class="fas fa-envelope"></i> julietontere@gmail.com</div>
+          <div class="contact-row"><i class="fas fa-phone"></i> +254 704 890 661</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright">&copy; 2027 Juliet Bosibori. All rights reserved.</span>
+        <a href="#hero" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lb" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close viewer"><i class="fas fa-times"></i></button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var header   = document.getElementById('header');
+    var nav      = document.getElementById('nav');
+    var navBtn   = document.getElementById('navToggle');
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      navBtn.classList.toggle('open', open);
+      navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.classList.toggle('no-scroll', open);
+    }
+
+    navBtn.addEventListener('click', function () {
+      setMenu(!nav.classList.contains('open'));
+    });
+
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () { setMenu(false); });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) setMenu(false);
+    });
+
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        header.classList.toggle('scrolled', window.scrollY > 60);
+        ticking = false;
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var sectionMap = [];
+    navLinks.forEach(function (link) {
+      var id = link.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if (el) sectionMap.push({ el: el, link: link });
+    });
+
+    if ('IntersectionObserver' in window && sectionMap.length) {
+      var navObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(function (l) { l.classList.remove('active'); });
+          var match = sectionMap.filter(function (s) { return s.el === entry.target; })[0];
+          if (match) match.link.classList.add('active');
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+      sectionMap.forEach(function (s) { navObserver.observe(s.el); });
+    }
+
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+      revealEls.forEach(function (el) { revealObserver.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('in'); });
+    }
+
+    var lb      = document.getElementById('lightbox');
+    var lbImg   = document.getElementById('lbImg');
+    var lbCap   = document.getElementById('lbCap');
+    var lbClose = document.getElementById('lbClose');
+    var lbPrev  = document.getElementById('lbPrev');
+    var lbNext  = document.getElementById('lbNext');
+
+    var galleryItems = Array.prototype.slice.call(document.querySelectorAll('[data-lb]'));
+    var currentIndex = 0;
+
+    function render(index) {
+      var total = galleryItems.length;
+      currentIndex = ((index % total) + total) % total;
+      var el = galleryItems[currentIndex];
+      lbImg.src = el.getAttribute('data-lb');
+      lbImg.alt = el.getAttribute('data-cap') || '';
+      lbCap.textContent = el.getAttribute('data-cap') || '';
+    }
+
+    function openLightbox(index) {
+      render(index);
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeLightbox() {
+      lb.classList.remove('open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('no-scroll');
+    }
+
+    galleryItems.forEach(function (el, i) {
+      el.addEventListener('click', function () { openLightbox(i); });
+    });
+
+    lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', function () { render(currentIndex - 1); });
+    lbNext.addEventListener('click', function () { render(currentIndex + 1); });
+
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLightbox();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') render(currentIndex + 1);
+      if (e.key === 'ArrowLeft') render(currentIndex - 1);
+    });
+
+    var touchStartX = 0;
+    lb.addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+
+    lb.addEventListener('touchend', function (e) {
+      var delta = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(delta) > 55) {
+        render(currentIndex + (delta < 0 ? 1 : -1));
+      }
+    }, { passive: true });
+
+  })();
+  </script>
+
+</body>
+</html>
